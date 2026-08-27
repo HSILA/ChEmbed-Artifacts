@@ -1,0 +1,4 @@
+cohort,n_groups,base_ap,vanilla_ap,progressive_ap,progressive_minus_base
+primary_4_to_30,518,0.176,0.203,0.315,0.139
+unambiguous_mapping,486,0.172,0.198,0.31,0.138
+broad_no_upper_size_limit,716,0.183,0.209,0.318,0.135

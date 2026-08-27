@@ -1,0 +1,4 @@
+model,key,n_groups,average_precision,recall_at_10
+Nomic,base,518,0.176,0.204
+ChEmbed-vanilla,vanilla,518,0.203,0.227
+ChEmbed-progressive,progressive,518,0.315,0.334

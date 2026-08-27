@@ -1,0 +1,19 @@
+\begin{table*}[t]
+% \small
+\caption{Summary of chemistry domain datasets used for training and evaluation}
+\label{tab:chemistry-datasets}
+\centering
+% \begin{tabularx}{\linewidth}{c l l c c c}
+\begin{tabular}{c l l c c c}
+\toprule
+Idx & Dataset              & Description                                                     & \# Samples & Usage & LLM used for query synthesis \\
+\midrule
+1   & PubChem compounds    & Title, IUPAC, SMILES, synonyms & 2,087,164 & Tokenizer & N/A \\
+2   & PubChem descriptions &  Compound descriptions    &   393,321  & Training & \texttt{gpt-4.1-nano} \\
+3   & S2ORC chemistry      & Filtered chemistry paragraphs  & 1,187,726  & Training & \texttt{gpt-4.1-nano} \\
+4   & ChemRxiv paragraphs       & Extracted ChemRxiv paragraphs (CC-BY)               &   139,057 & Training & \texttt{o3-mini} \\
+5   & ChemRxiv paragraphs        & Extracted ChemRxiv paragraphs (CC-BY-NC) &    69,457  & Evaluation & \texttt{Claude 3.7 Sonnet} \\
+6   & ChemRxiv metadata    & Title and abstract ChemRxiv preprints           &    30,378 & Training & N/A \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,28 @@
+[project]
+name = "chembed-evaluation"
+version = "0.1.0"
+description = "MTEB evaluation scripts for the ChEmbed benchmarks"
+requires-python = ">=3.12"
+dependencies = [
+    "mteb[gritlm,openai]==2.7.12",
+    "sentence-transformers>=5.2.0",
+    "einops>=0.8.0",
+    "loguru>=0.7.3",
+    "python-dotenv>=1.2.1",
+    "boto3>=1.42.31",
+    "openai>=2.15.0",
+    "huggingface-hub>=0.34.0,<1.0",
+    "ruff>=0.14.13",
+    "torch==2.9.0",
+    "numpy<2.0.0",
+    "ninja",
+    "setuptools",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]
+exclude = ["logs", "models", "results"]
+
+[tool.uv]
+package = false

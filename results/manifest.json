@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "format": "MTEB ResultCache",
+  "collections": {
+    "chemrxiv": {
+      "path": "chemrxiv/results",
+      "json_files": 114,
+      "task_results": 57,
+      "model_revisions": 57
+    },
+    "chembed_chemteb": {
+      "path": "ChEmbed/chemteb/results",
+      "json_files": 290,
+      "task_results": 280,
+      "model_revisions": 10
+    },
+    "chembed_mteb": {
+      "path": "ChEmbed/mteb/results",
+      "json_files": 420,
+      "task_results": 410,
+      "model_revisions": 10
+    }
+  }
+}

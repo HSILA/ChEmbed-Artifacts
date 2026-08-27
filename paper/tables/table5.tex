@@ -1,0 +1,33 @@
+\begin{table*}[!b]
+\centering \small
+\caption{Performance comparison across shared non‑retrieval task categories in MTEB and ChemTEB, covering open‑domain and chemistry‑specific data, respectively. Evaluation metrics are: accuracy for Classification, V‑measure for Clustering, and average precision (AP) for Pair Classification. Mean (Task) reports the average score across all individual tasks, while Mean (Task Type) first averages results within each task category and then computes the mean across the category‑level averages.
+}
+\label{tab:nonretrieval-wide}
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{l
+              ccc cc
+              ccc cc}
+\toprule
+& \multicolumn{5}{c}{\textbf{ChemTEB}} & \multicolumn{5}{c}{\textbf{MTEB}}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+Model
+& Cls & Clust & Pair & Mean (T) & Mean (T-type)
+& Cls & Clust & Pair & Mean (T) & Mean (T-type)\\
+\midrule
+nomic-embed-text-v1-unsupervised & 0.825 & 0.560 & \textbf{0.632} & 0.763 & 0.672
+               & 0.688 & 0.442 & 0.832 & 0.607 & 0.654 \\
+nomic-embed-text-v1 & \textbf{0.838} & \textbf{0.607} & 0.591 & \textbf{0.768} & \textbf{0.679}
+               & 0.684 & \textbf{0.458} & \textbf{0.851} & \textbf{0.616} & \textbf{0.665} \\
+\texttt{ChEmbed\textsubscript{vanilla}} & 0.807 & 0.508 & 0.585 & 0.736 & 0.633
+               & 0.698 & 0.434 & 0.846 & 0.610 & 0.659 \\
+\texttt{ChEmbed\textsubscript{full}} & 0.809 & 0.509 & 0.550 & 0.730 & 0.623
+               & 0.698 & 0.433 & 0.844 & 0.609 & 0.658 \\
+\texttt{ChEmbed\textsubscript{plug}} & 0.806 & 0.477 & 0.550 & 0.725 & 0.611
+               & 0.696 & 0.430 & 0.843 & 0.607 & 0.656 \\
+\texttt{ChEmbed\textsubscript{progressive}} & 0.817 & 0.497 & 0.545 & 0.733 & 0.619
+               & \textbf{0.699} & 0.437 & 0.849 & 0.613 & 0.662 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

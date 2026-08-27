@@ -1,0 +1,17 @@
+{
+  "corpus_descriptions": 44887,
+  "retained_chebi_to_pubchem_mappings": 42068,
+  "mapped_cids": 40656,
+  "roles_with_at_least_one_member": 1313,
+  "roles_with_1_to_3_members": 597,
+  "roles_with_4_to_30_members": 518,
+  "roles_with_more_than_30_members": 198,
+  "primary_groups": 518,
+  "primary_memberships": 5783,
+  "primary_unique_cids": 4494,
+  "primary_queries": 1554,
+  "all_queries": 2148,
+  "broad_groups": 716,
+  "role_phrase_masked_memberships": 5110,
+  "role_phrase_mask_fraction": 0.884
+}

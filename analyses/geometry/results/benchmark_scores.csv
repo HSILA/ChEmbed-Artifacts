@@ -1,0 +1,10 @@
+model,corpus,mrr_at_10,ndcg_at_10,recall_at_10
+base,chemrxiv,0.781,0.82,0.94
+base,chemnq,0.61,0.649,0.87
+base,chemhotpot,0.847,0.872,0.944
+vanilla,chemrxiv,0.879,0.903,0.974
+vanilla,chemnq,0.581,0.587,0.753
+vanilla,chemhotpot,0.762,0.805,0.944
+progressive,chemrxiv,0.882,0.906,0.981
+progressive,chemnq,0.552,0.552,0.698
+progressive,chemhotpot,0.75,0.772,0.833

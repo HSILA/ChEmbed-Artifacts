@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+\textbf{Term} & \textbf{ChemVocab (ours)} & \textbf{\texttt{bert-base-uncased}} \\
+\midrule
+\texttt{chlorofluorocarbon} & \texttt{chloro/fluoro/carbon} & \texttt{ch/lor/of/lu/oro/carbon} \\
+\texttt{acetaminophen} & \texttt{acet/amino/phen} & \texttt{ace/tam/ino/ph/en} \\
+\texttt{secbutylamine} & \texttt{sec/butyl/amine} & \texttt{sec/bu/ty/lam/ine} \\
+\texttt{nitrophenylphosphate} & \texttt{nitrophenyl/phosphate} & \texttt{ni/tro/ph/en/yl/ph/os/phate} \\
+\bottomrule
+\end{tabular}
+\caption{Qualitative comparison of chemical nomenclature segmentation: Our augmented \textbf{ChemVocab} maintains semantic sub-units (e.g., functional groups) compared to the over-segmentation observed in the general-purpose \texttt{bert-base-uncased} tokenizer.}
+\label{tab:chemvocab-examples}
+\end{table*}

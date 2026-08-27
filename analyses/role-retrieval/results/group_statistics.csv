@@ -1,0 +1,5 @@
+condition,comparison,n_groups,groups_improved,groups_declined,mean_ap_gain,ci_low,ci_high,p_value_two_sided
+original,vanilla_minus_base,518,298,220,0.027,0.015,0.038,3.49e-06
+original,progressive_minus_base,518,435,83,0.139,0.124,0.154,2.83e-58
+role_phrase_masked,vanilla_minus_base,518,293,225,0.008,0.001,0.014,0.0246
+role_phrase_masked,progressive_minus_base,518,351,167,0.039,0.029,0.049,9.59e-15

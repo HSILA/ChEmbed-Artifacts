@@ -1,0 +1,18 @@
+[project]
+name = "chembed-geometry"
+version = "0.1.0"
+description = "Embedding-geometry analysis for ChEmbed Section 5.3 and its ESI"
+requires-python = "==3.12.*"
+dependencies = [
+    "einops>=0.8.2",
+    "huggingface-hub>=0.34.0",
+    "matplotlib>=3.10.0",
+    "numpy>=1.26,<2",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "scikit-learn>=1.7.0",
+    "sentence-transformers>=5.0.0",
+]
+
+[tool.uv]
+package = false

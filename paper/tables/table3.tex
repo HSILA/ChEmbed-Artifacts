@@ -1,0 +1,17 @@
+\subsection{Domain-Specific Retrieval Performance}
+\begin{table}[!b]
+    \centering
+    \caption{Impact of different tokenizer-adaptation variants on ChemRxiv retrieval performance}
+    \label{tab:tok-ablation}
+    \begin{tabular}{lcc}
+    \toprule
+    \textbf{Variant} & $MRR@10$ & $\Delta$ vs.\ baseline (pp) \\
+    \midrule
+    \texttt{nomic-embed-text-v1} (baseline)       & 0.781 & --      \\
+    \texttt{ChEmbed\textsubscript{vanilla}}       & 0.879 & +9.8    \\
+    \texttt{ChEmbed\textsubscript{full}}          & 0.869 & +8.8    \\
+    \texttt{ChEmbed\textsubscript{plug}}          & 0.878 & +9.7    \\
+    \textbf{\texttt{ChEmbed\textsubscript{progressive}}} & \textbf{0.882} & +10.1   \\
+    \bottomrule
+    \end{tabular}
+\end{table}

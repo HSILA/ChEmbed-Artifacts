@@ -1,0 +1,8 @@
+.cache/
+.hf-modules/
+.mpl-cache/
+.uv-cache/
+.venv/
+__pycache__/
+*.pyc
+generated/

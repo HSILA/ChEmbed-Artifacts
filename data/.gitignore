@@ -1,0 +1,10 @@
+.venv/
+.env
+.env.*
+!.env.example
+**/__pycache__/
+chemrxiv/files/
+pubchem/data/
+pubchem/compounds.csv
+pubchem/descriptions.csv
+query-generation/runs/

@@ -1,0 +1,5 @@
+corpus,comparison,mean_difference,n_queries,ci_low,ci_high,n_bootstraps,paired_sign_flip_p_value_two_sided,n_sign_assignments,sign_flip_mode
+chemnq,vanilla_minus_base,-0.028,27,-0.13,0.078,20000.0,,,
+chemnq,progressive_minus_base,-0.058,27,-0.174,0.062,20000.0,,,
+chemhotpot,vanilla_minus_base,-0.085,18,,,,0.125,262144.0,exact_enumeration
+chemhotpot,progressive_minus_base,-0.097,18,,,,0.125,262144.0,exact_enumeration

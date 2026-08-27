@@ -1,0 +1,7 @@
+condition,model,key,n_groups,average_precision,recall_at_10
+original,Nomic,base,518,0.176,0.204
+original,ChEmbed-vanilla,vanilla,518,0.203,0.227
+original,ChEmbed-progressive,progressive,518,0.315,0.334
+role_phrase_masked,Nomic,base,518,0.052,0.072
+role_phrase_masked,ChEmbed-vanilla,vanilla,518,0.06,0.076
+role_phrase_masked,ChEmbed-progressive,progressive,518,0.091,0.112

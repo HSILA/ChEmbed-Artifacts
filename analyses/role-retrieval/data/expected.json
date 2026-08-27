@@ -1,0 +1,157 @@
+{
+  "chebi_release": 253,
+  "chebi_release_date": "2026-07-07",
+  "source_counts": {
+    "explicit_chebi_url_links": 174364,
+    "exact_inchi_links": 3839,
+    "corpus_descriptions": 44887,
+    "retained_chebi_to_pubchem_mappings": 42068,
+    "mapped_cids": 40656,
+    "roles_with_at_least_one_member": 1313,
+    "roles_with_1_to_3_members": 597,
+    "roles_with_4_to_30_members": 518,
+    "roles_with_more_than_30_members": 198,
+    "primary_groups": 518,
+    "primary_memberships": 5783,
+    "primary_unique_cids": 4494,
+    "worked_example_records": 8
+  },
+  "task_counts": {
+    "primary_queries": 1554,
+    "all_queries": 2148,
+    "broad_groups": 716,
+    "role_phrase_masked_memberships": 5110
+  },
+  "ordered_sha256": {
+    "corpus_cids": "140699c321aec87493b1a827887d08afcda8052bfece926fe655c8e35db720b3",
+    "queries": "70b3536dcbb11c9f4ebc2cf95808e53a2e968746496079b7a8ef052858306187",
+    "masked_documents": "acc6b268545768ba44ddddf07ff5da02e260442c79a13b38ae33f37c1a235554"
+  },
+  "results": {
+    "_note": "Rounded values as reported in Section 5.4. Embedding vectors are not bit-reproducible across platforms, so they are pinned by their ordered input hashes rather than by an output hash; these rounded results are stable to that float noise.",
+    "model_summary": {
+      "base": {
+        "average_precision": 0.176,
+        "recall_at_10": 0.204
+      },
+      "vanilla": {
+        "average_precision": 0.203,
+        "recall_at_10": 0.227
+      },
+      "progressive": {
+        "average_precision": 0.315,
+        "recall_at_10": 0.334
+      }
+    },
+    "masked_model_summary": {
+      "base": {
+        "average_precision": 0.052,
+        "recall_at_10": 0.072
+      },
+      "vanilla": {
+        "average_precision": 0.06,
+        "recall_at_10": 0.076
+      },
+      "progressive": {
+        "average_precision": 0.091,
+        "recall_at_10": 0.112
+      }
+    },
+    "group_statistics": {
+      "original|vanilla_minus_base": {
+        "n_groups": 518,
+        "groups_improved": 298,
+        "groups_declined": 220,
+        "mean_ap_gain": 0.027,
+        "ci_low": 0.015,
+        "ci_high": 0.038
+      },
+      "original|progressive_minus_base": {
+        "n_groups": 518,
+        "groups_improved": 435,
+        "groups_declined": 83,
+        "mean_ap_gain": 0.139,
+        "ci_low": 0.124,
+        "ci_high": 0.154
+      },
+      "role_phrase_masked|vanilla_minus_base": {
+        "n_groups": 518,
+        "groups_improved": 293,
+        "groups_declined": 225,
+        "mean_ap_gain": 0.008,
+        "ci_low": 0.001,
+        "ci_high": 0.014
+      },
+      "role_phrase_masked|progressive_minus_base": {
+        "n_groups": 518,
+        "groups_improved": 351,
+        "groups_declined": 167,
+        "mean_ap_gain": 0.039,
+        "ci_low": 0.029,
+        "ci_high": 0.049
+      }
+    },
+    "maximum_p_value_two_sided": {
+      "original|progressive_minus_base": 0.001,
+      "original|vanilla_minus_base": 0.001
+    },
+    "template_gains": {
+      "T1": 0.168,
+      "T2": 0.112,
+      "T3": 0.137
+    },
+    "sensitivity": {
+      "primary_4_to_30": {
+        "n_groups": 518,
+        "progressive_minus_base": 0.139
+      },
+      "unambiguous_mapping": {
+        "n_groups": 486,
+        "progressive_minus_base": 0.138
+      },
+      "broad_no_upper_size_limit": {
+        "n_groups": 716,
+        "progressive_minus_base": 0.135
+      }
+    },
+    "factor_xa": {
+      "records": 8,
+      "nomic_in_top_ten": 3,
+      "progressive_in_top_ten": 7,
+      "ranks": {
+        "10182969": [
+          80,
+          1
+        ],
+        "10271857": [
+          10,
+          2
+        ],
+        "10275777": [
+          72,
+          3
+        ],
+        "11634458": [
+          8,
+          4
+        ],
+        "25022378": [
+          37,
+          5
+        ],
+        "9875401": [
+          49,
+          6
+        ],
+        "44610678": [
+          13,
+          9
+        ],
+        "10280735": [
+          7,
+          12
+        ]
+      }
+    }
+  }
+}

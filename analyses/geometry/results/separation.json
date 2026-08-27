@@ -1,0 +1,113 @@
+{
+  "sample": {
+    "n": 1600,
+    "literature": 800,
+    "chemnq": 400,
+    "chemhotpot": 400,
+    "seed": 1337
+  },
+  "embedding_probe": {
+    "n": 1600,
+    "n_components": 64,
+    "seed": 1337,
+    "accuracy": 0.956,
+    "chance_accuracy": 0.5,
+    "accuracy_ci_low": 0.946,
+    "accuracy_ci_high": 0.966,
+    "permutation_p_value": 0.001,
+    "n_permutations": 999
+  },
+  "length_only_probe": {
+    "n": 1600,
+    "seed": 1337,
+    "accuracy": 0.761,
+    "chance_accuracy": 0.5
+  },
+  "length_matching": {
+    "n": 766,
+    "method": "matching within deciles of log word count"
+  },
+  "length_matched_embedding_probe": {
+    "n": 766,
+    "n_components": 64,
+    "seed": 1338,
+    "accuracy": 0.936,
+    "chance_accuracy": 0.5
+  },
+  "length_matched_length_only_probe": {
+    "n": 766,
+    "seed": 1338,
+    "accuracy": 0.471,
+    "chance_accuracy": 0.5
+  },
+  "probe_sensitivity": [
+    {
+      "n": 1600,
+      "n_components": 32,
+      "seed": 1337,
+      "accuracy": 0.949,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 32,
+      "seed": 2027,
+      "accuracy": 0.95,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 32,
+      "seed": 8675309,
+      "accuracy": 0.954,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 64,
+      "seed": 1337,
+      "accuracy": 0.956,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 64,
+      "seed": 2027,
+      "accuracy": 0.959,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 64,
+      "seed": 8675309,
+      "accuracy": 0.951,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 128,
+      "seed": 1337,
+      "accuracy": 0.961,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 128,
+      "seed": 2027,
+      "accuracy": 0.956,
+      "chance_accuracy": 0.5
+    },
+    {
+      "n": 1600,
+      "n_components": 128,
+      "seed": 8675309,
+      "accuracy": 0.955,
+      "chance_accuracy": 0.5
+    }
+  ],
+  "same_source_knn": {
+    "k": 10,
+    "same_source_rate": 0.864,
+    "random_label_expectation": 0.5
+  }
+}

@@ -1,0 +1,19 @@
+[project]
+name = "chembed-role-retrieval"
+version = "0.1.0"
+description = "Chemical-role retrieval analysis for ChEmbed Section 5.4"
+requires-python = "==3.12.*"
+dependencies = [
+    "einops>=0.8.2",
+    "huggingface-hub>=0.34.0",
+    "matplotlib>=3.10.0",
+    "numpy>=1.26,<2",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "rdkit>=2024.3.1",
+    "scipy>=1.14.0",
+    "sentence-transformers>=5.0.0",
+]
+
+[tool.uv]
+package = false

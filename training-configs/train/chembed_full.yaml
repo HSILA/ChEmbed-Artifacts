@@ -1,0 +1,51 @@
+# Training configuration for ChEmbed_full (ChemVocab tokenizer, all parameters trainable)
+# Launch: torchrun --nproc-per-node=4 train.py --config=training-configs/train/chembed_full.yaml --dtype=bf16
+
+train_args:
+  num_epochs: 10
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_pct: 0.05
+  checkpoint: null
+  wandb: false
+  wandb_run_name: "chembed-full"
+  wandb_project_name: "chembed-contrastors"
+  wandb_entity: "your-wandb-entity"
+  log_grads_every: 10
+  log_lr_every: 10
+  save_every: 3000
+  chunk_size: 32
+  output_dir: "ckpts/chembed-full"
+  schedule_type: "linear"
+  max_grad_norm: 1.0
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  grad_cache: true
+  loss_fn: "clip"
+  clamp_logits: false
+  logit_max: 100
+
+model_args:
+  model_type: "encoder"
+  logit_scale: 50                  # Fixed InfoNCE temperature tau = 1 / 50 = 0.02
+  trainable_logit_scale: false
+  seq_len: 2048
+  pooling: "mean"
+  nomic_encoder: true
+  add_prefix: true
+  num_negatives: 7                 # Unused for pair-only shards (in-batch negatives used)
+  tokenizer_name: "BASF-AI/ChemVocab"
+  model_name: "nomic-ai/nomic-embed-text-v1"
+  pretrained: true
+  trainable_params: "all"
+
+data_args:
+  input_shards: "training-configs/data/chem_contrastive.yaml"
+  workers: 8
+  batch_size: 16384
+  seed: 42
+  shuffle: false
+  download: false
+  streaming: true
+  weighted_sampling: false
+  verbose: true

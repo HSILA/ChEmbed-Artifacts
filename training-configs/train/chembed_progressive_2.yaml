@@ -2,7 +2,7 @@
 # Launch: torchrun --nproc-per-node=4 train.py --config=training-configs/train/chembed_progressive_2.yaml --dtype=bf16
 
 train_args:
-  num_epochs: 20
+  num_epochs: 20                   # Epochs 10-19 (10 additional epochs; start_epoch=10 parsed from model_args.checkpoint)
   learning_rate: 2.0e-5
   weight_decay: 0.01
   warmup_pct: 0.05
